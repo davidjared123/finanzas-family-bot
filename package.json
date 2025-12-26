@@ -1,0 +1,31 @@
+{
+  "name": "finanzas-family-bot",
+  "version": "1.0.0",
+  "description": "Bot de gestión financiera bimoneda (USD/BS) para WhatsApp con Evolution API, Google Sheets y Gemini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "finanzas",
+    "bcv",
+    "gemini",
+    "google-sheets"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
