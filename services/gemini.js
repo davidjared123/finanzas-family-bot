@@ -40,7 +40,7 @@ Responde SOLO con el JSON, ejemplo:
  */
 async function analyzeMessage(text) {
     try {
-        const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+        const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
 
         const result = await model.generateContent([
             SYSTEM_PROMPT,
@@ -66,7 +66,7 @@ async function analyzeMessage(text) {
  */
 async function analyzeImage(imageBuffer, mimeType) {
     try {
-        const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+        const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
 
         // Convertir buffer a base64
         const base64Image = imageBuffer.toString('base64');
